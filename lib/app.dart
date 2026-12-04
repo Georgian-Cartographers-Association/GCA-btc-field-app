@@ -18,7 +18,8 @@ class BtkApp extends ConsumerWidget {
     final geoTextTheme = GoogleFonts.notoSansGeorgianTextTheme();
 
     return MaterialApp.router(
-      title: 'BTC Field App',
+      // The window and browser tab title, in the app's language.
+      onGenerateTitle: (context) => AppLocalizations.of(context)!.appTitle,
       debugShowCheckedModeBanner: false,
       routerConfig: appRouter,
       scaffoldMessengerKey: AppMessenger.key,

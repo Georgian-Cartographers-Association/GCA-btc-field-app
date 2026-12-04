@@ -9,7 +9,7 @@ class AppLocalizationsEn extends AppLocalizations {
   AppLocalizationsEn([String locale = 'en']) : super(locale);
 
   @override
-  String get appTitle => 'BTC Field App';
+  String get appTitle => 'NTC Field App';
 
   @override
   String get mapTitle => 'Map';
@@ -75,13 +75,13 @@ class AppLocalizationsEn extends AppLocalizations {
   String get layerBoundary => 'Georgia Boundary';
 
   @override
-  String get layerPoints => 'BTC Points';
+  String get layerPoints => 'NTC Points';
 
   @override
-  String get btkFormTitle => 'BTC Description';
+  String get btkFormTitle => 'NTC Description';
 
   @override
-  String get btkId => 'BTC ID';
+  String get btkId => 'NTC ID';
 
   @override
   String get date => 'Date';
@@ -244,7 +244,7 @@ class AppLocalizationsEn extends AppLocalizations {
   String get total => 'Total';
 
   @override
-  String get verticalStructure => 'BTC Vertical Structure';
+  String get verticalStructure => 'NTC Vertical Structure';
 
   @override
   String get vertStructTypeName => 'V.S. Type Name';
@@ -611,23 +611,23 @@ class AppLocalizationsEn extends AppLocalizations {
   String get fileType => 'File type';
 
   @override
-  String get btkFileTitle => 'BTC record (.btk)';
+  String get btkFileTitle => 'NTC record (.ntc)';
 
   @override
-  String get btkFileSub => 'Text data';
+  String get btkFileSub => 'Text data; older .btk files open too';
 
   @override
-  String get btkzFileTitle => 'BTC with photos (.btkz)';
+  String get btkzFileTitle => 'NTC with photos (.ntcz)';
 
   @override
-  String get btkzFileSub => 'Records + photos';
+  String get btkzFileSub => 'Records + photos; older .btkz files open too';
 
   @override
   String get deleteRecordConfirm =>
       'Are you sure you want to delete this record?';
 
   @override
-  String get exportBtc => 'Export BTC';
+  String get exportBtc => 'Export NTC';
 
   @override
   String get savedRecords => 'Saved records';
@@ -1046,7 +1046,7 @@ class AppLocalizationsEn extends AppLocalizations {
   String get altitudeRange => '−500 … 9000 m';
 
   @override
-  String get btkFullTitle => 'Natural-Territorial Complex (BTC) description';
+  String get btkFullTitle => 'Natural-Territorial Complex (NTC) description';
 
   @override
   String get locationHint => 'Place name / description';
@@ -1059,7 +1059,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get geomassHeader =>
-      'Geomass research — above-ground part of the BTC vertical profile';
+      'Geomass research — above-ground part of the NTC vertical profile';
 
   @override
   String get treePhytomassHeader => 'Tree phytomass (t/ha)';
@@ -1264,19 +1264,19 @@ class AppLocalizationsEn extends AppLocalizations {
   String get fileReadFailed => 'Could not read the file';
 
   @override
-  String get invalidBtkFile => 'Invalid .btk file format';
+  String get invalidBtkFile => 'Invalid .ntc file format';
 
   @override
-  String get invalidBtkzFile => 'Invalid .btkz format';
+  String get invalidBtkzFile => 'Invalid .ntcz format';
 
   @override
-  String get shareRecordsGeoJson => 'BTC records — GeoJSON';
+  String get shareRecordsGeoJson => 'NTC records — GeoJSON';
 
   @override
-  String get shareRecordsCsv => 'BTC records — CSV';
+  String get shareRecordsCsv => 'NTC records — CSV';
 
   @override
-  String get shareRecordsKml => 'BTC KML';
+  String get shareRecordsKml => 'NTC KML';
 
   @override
   String get savePdfTitle => 'Save PDF';
@@ -1285,10 +1285,10 @@ class AppLocalizationsEn extends AppLocalizations {
   String get pdfSaved => 'PDF saved';
 
   @override
-  String get exportBtkTitle => 'Export BTC records';
+  String get exportBtkTitle => 'Export NTC records';
 
   @override
-  String get exportBtkzTitle => 'BTC records + photos';
+  String get exportBtkzTitle => 'NTC records + photos';
 
   @override
   String get exported => 'Exported';
@@ -1533,7 +1533,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String btkNumber(String id) {
-    return 'BTC #$id';
+    return 'NTC #$id';
   }
 
   @override
@@ -1599,7 +1599,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String shareBtkFile(String filename) {
-    return 'BTC — $filename';
+    return 'NTC — $filename';
   }
 
   @override
@@ -1656,7 +1656,7 @@ class AppLocalizationsEn extends AppLocalizations {
   String get compareAction => 'Compare';
 
   @override
-  String get compareTitle => 'Compare BTCs';
+  String get compareTitle => 'Compare NTCs';
 
   @override
   String get compareOnlyDifferences => 'Only differences';
@@ -1871,7 +1871,7 @@ class AppLocalizationsEn extends AppLocalizations {
   String get gpsSignalLost => 'GPS signal lost. Recorded points are saved.';
 
   @override
-  String get trackNotificationTitle => 'BTC Field App';
+  String get trackNotificationTitle => 'NTC Field App';
 
   @override
   String get trackNotificationText => 'Recording a GPS track';
@@ -2116,7 +2116,7 @@ class AppLocalizationsEn extends AppLocalizations {
   String get statsExportAction => 'Export results (CSV)';
 
   @override
-  String get statsExportSubject => 'BTC statistics — CSV';
+  String get statsExportSubject => 'NTC statistics — CSV';
 
   @override
   String statsExportCovers(Object count, Object total) {
@@ -2137,7 +2137,7 @@ class AppLocalizationsEn extends AppLocalizations {
   String get exportDepthToCm => 'Depth, to (cm)';
 
   @override
-  String get shareRecordsXlsx => 'BTC records — Excel';
+  String get shareRecordsXlsx => 'NTC records — Excel';
 
   @override
   String get exportExcelAll => 'Excel (all tables)';

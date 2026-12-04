@@ -43,16 +43,16 @@ class Note extends Block {
   final String text;
 }
 
-const guideTitle = 'BTC Field Guide';
-const guideShortTitle = 'BTC Field Guide';
+const guideTitle = 'NTC Field Guide';
+const guideShortTitle = 'NTC Field Guide';
 const guideSubtitle =
     'Describing a natural-territorial complex in the field: a short English '
-    'companion to the BTC Field App';
+    'companion to the NTC Field App';
 const guideEdition = 'English edition 1.0 (draft), 2026';
 
 const coverNote =
     'This guide is an independent, abridged text written for the English '
-    'interface of the BTC Field App. It is not a translation. It follows the '
+    'interface of the NTC Field App. It is not a translation. It follows the '
     'landscape-geophysical field method of Prof. Niko Beruchashvili as taught '
     'at Ivane Javakhishvili Tbilisi State University, and explains how to fill '
     'in each part of the app\'s form. The full method, with its theory, '
@@ -64,18 +64,18 @@ const guide = <Block>[
   Chapter('1. Before you start'),
   Section('1.1 What you are describing'),
   Para(
-    'A natural-territorial complex (BTC, from its Georgian name) is a piece '
+    'A natural-territorial complex (NTC) is a piece '
     'of land where relief, rock, water, air, soil, plants and animals work '
     'together as one system. In the field the smallest such unit, the '
     'facies, is the usual object: a patch with one position on the slope, '
     'one kind of substrate, one moisture regime and one plant community.',
   ),
   Para(
-    'The method looks at a BTC as a vertical column. It runs from the top '
+    'The method looks at a NTC as a vertical column. It runs from the top '
     'of the vegetation down through the soil to the rock below, and is made '
     'of layers called geohorizons. Each geohorizon is built from geomasses: '
     'air, living plant matter, dead plant matter, soil, rock and water. '
-    'Describing a BTC means recording where it is, what conditions shape '
+    'Describing a NTC means recording where it is, what conditions shape '
     'it, and how this column is built.',
   ),
   Section('1.2 The three stages of the work'),
@@ -90,7 +90,7 @@ const guide = <Block>[
   ]),
   Para(
     'The app supports the field stage. Records can be exported as PDF, '
-    'Excel, CSV, KML or BTC files for the desk work that follows.',
+    'Excel, CSV, KML or NTC files for the desk work that follows.',
   ),
   Section('1.3 Choosing the plots'),
   Para(
@@ -99,9 +99,9 @@ const guide = <Block>[
     'the same record lies inside it.',
   ),
   Bullets([
-    'Key plot: placed in the most typical BTC, so that what you learn can be '
+    'Key plot: placed in the most typical NTC, so that what you learn can be '
         'carried over to a wider area. Add more key plots where the vertical '
-        'structure or the state of the BTC clearly changes. In a forest, make '
+        'structure or the state of the NTC clearly changes. In a forest, make '
         'it large enough to hold about 50 trees. Lay it out as a rectangle '
         'with the long side running down the slope, and measure all four '
         'sides with a tape.',
@@ -110,7 +110,7 @@ const guide = <Block>[
         'table below).',
     'Record plot: a small square or rectangle (1 × 1 m, 0.5 × 0.5 m, 1 × 0.5 m '
         'or 2 × 1 m) for cutting and weighing grasses and dead plant matter. '
-        'Usually 3 to 5 per BTC, or a single one in a very simple BTC.',
+        'Usually 3 to 5 per NTC, or a single one in a very simple NTC.',
     'Soil pit: usually 1 m long, 0.5 m wide and 1 m deep. Rock or many '
         'stones may stop it at about 0.5 m.',
   ]),
@@ -213,7 +213,7 @@ const guide = <Block>[
   Chapter('3. Physico-geographic tab'),
   Section('3.1 Geological formation'),
   Para(
-    'Name the rock the BTC is built on, its age if known, and how it lies. '
+    'Name the rock the NTC is built on, its age if known, and how it lies. '
     'The best evidence is a natural outcrop or a cut such as a road '
     'cutting or a stream bank. Without one, use a geological map; for '
     'Georgia the 1:200 000 sheets are the easiest to obtain. Plants can '
@@ -276,14 +276,14 @@ const guide = <Block>[
   Section('3.5 Migration regime'),
   Para(
     'The migration regime describes how water and the matter it carries '
-    'move through the BTC. It depends on the position in the relief and on '
+    'move through the NTC. It depends on the position in the relief and on '
     'the slope.',
   ),
   Bullets([
     'Eluvial (autonomous): flat or almost flat watersheds. Water comes only '
         'from precipitation; matter is leached downwards and out.',
     'Transeluvial: slopes. Matter both arrives from above and leaves '
-        'downslope, so the BTC is a place of transit.',
+        'downslope, so the NTC is a place of transit.',
     'Eluvial-accumulative and accumulative-eluvial: lower slopes and foot '
         'slopes, where matter starts to accumulate.',
     'Transaccumulative: hollows and valley floors with throughflow.',
@@ -326,7 +326,7 @@ const guide = <Block>[
   Para(
     'Record where the moisture comes from and how much there is. Most '
     'places have more than one source, and the source can change with the '
-    'state of the BTC during the year.',
+    'state of the NTC during the year.',
   ),
   Bullets([
     'Atmospheric: moisture from precipitation only.',
@@ -514,7 +514,7 @@ const guide = <Block>[
   Chapter('6. Geomass tab'),
   Section('6.1 Geomasses'),
   Para(
-    'A geomass is a body of matter of one kind inside the BTC. Its '
+    'A geomass is a body of matter of one kind inside the NTC. Its '
     'class is written with a capital letter, and smaller letters add the '
     'type. The main classes are:',
   ),
@@ -614,7 +614,7 @@ const guide = <Block>[
   Chapter('7. Vertical structure tab'),
   Section('7.1 The sketch'),
   Para(
-    'Start with a coloured drawing of the BTC column, from the tree tops '
+    'Start with a coloured drawing of the NTC column, from the tree tops '
     'to the rock. Give each geomass its own colour, for example brown for '
     'trunks and branches, dark green for needles and light green for leaves '
     'and grass. In forests use two scales: one for the whole column and a '
@@ -738,20 +738,20 @@ const guide = <Block>[
   // 8 ------------------------------------------------------------------------
   Chapter('8. Glossary'),
   Bullets([
-    'BTC: natural-territorial complex, the unit of landscape study.',
-    'Facies: the smallest BTC, uniform in position, substrate, moisture and '
+    'NTC: natural-territorial complex, the unit of landscape study.',
+    'Facies: the smallest NTC, uniform in position, substrate, moisture and '
         'plant cover.',
     'Geomass: a body of matter of one kind (air, plants, dead plant matter, '
-        'soil, rock, water) inside a BTC.',
-    'Geohorizon: a layer of the BTC column with a uniform set and ratio of '
+        'soil, rock, water) inside a NTC.',
+    'Geohorizon: a layer of the NTC column with a uniform set and ratio of '
         'geomasses.',
     'Vertical structure: the order of geohorizons and the links between '
         'them.',
-    'State (stex): the condition of a BTC over one day; a BTC passes through '
+    'State (stex): the condition of a NTC over one day; a NTC passes through '
         'several states in a year.',
-    'Key plot: the main plot where a BTC is described.',
+    'Key plot: the main plot where a NTC is described.',
     'Migration regime: how water and matter move into, through and out of a '
-        'BTC.',
+        'NTC.',
     'Projective cover: the share of the ground covered by plants, seen from '
         'above.',
     'Mortmass: dead plant matter, standing or lying.',

@@ -1,6 +1,6 @@
-# ბტკ საველე აპლიკაცია · BTC Field App
+# ბტკ საველე აპლიკაცია · NTC Field App
 
-[![Launch BTC Web](https://img.shields.io/badge/Launch-BTC%20Web-2D8653?logo=googlechrome&logoColor=white)](https://btc.qgis.ge)
+[![Launch NTC Web](https://img.shields.io/badge/Launch-NTC%20Web-2D8653?logo=googlechrome&logoColor=white)](https://btc.qgis.ge)
 [![Google Play](https://img.shields.io/badge/Google%20Play-ge.btc.field__app-414141?logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=ge.btc.field_app)
 [![GCA GitHub](https://img.shields.io/badge/Georgian%20Cartographers%20Association-GitHub-181717?logo=github&logoColor=white)](https://github.com/Georgian-Cartographers-Association)
 [![Build & Release](https://github.com/Georgian-Cartographers-Association/GCA-btc-field-app/actions/workflows/release.yml/badge.svg)](https://github.com/Georgian-Cartographers-Association/GCA-btc-field-app/actions/workflows/release.yml)
@@ -16,18 +16,18 @@
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.22171694.svg)](https://doi.org/10.5281/zenodo.22171694)
 [![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/Georgian-Cartographers-Association/GCA-btc-field-app)
 
-თბილისის სახელმწიფო უნივერსიტეტისა და **[საქართველოს კარტოგრაფთა ასოციაციის](https://github.com/Georgian-Cartographers-Association)** ერთობლივი პროექტი — **ბუნებრივ-ტერიტორიული კომპლექსების (ბტკ) ველური კვლევის ღია კოდის პლატფორმა.** მუშაობს ვებ-ბრაუზერში, Android ტელეფონზე, Windows-სა და Linux-ზე — მონაცემები ნაგულისხმევად მოწყობილობაზე რჩება, ღრუბლოვანი სინქრონიზაცია არასავალდებულოა.
+თბილისის სახელმწიფო უნივერსიტეტისა და **[საქართველოს კარტოგრაფთა ასოციაციის](https://github.com/Georgian-Cartographers-Association)** ერთობლივი პროექტი — **ბუნებრივ-ტერიტორიული კომპლექსების (ბტკ) საველე კვლევის ღია კოდის პლატფორმა.** მუშაობს ვებ-ბრაუზერში, Android ტელეფონზე, Windows-სა და Linux-ზე — მონაცემები ნაგულისხმევად მოწყობილობაზე რჩება, ღრუბლოვანი სინქრონიზაცია არასავალდებულოა.
 
-A joint project of Tbilisi State University and the **Georgian Cartographers Association** — a free, open-source field survey platform for **landscape natural-territorial complexes (NTC/BTC)**. Runs on the web, Android, Windows, and Linux, with your data stored locally by default and optional cloud sync.
+A joint project of Tbilisi State University and the **Georgian Cartographers Association** — a free, open-source field survey platform for **landscape natural-territorial complexes (NTC)**. Runs on the web, Android, Windows, and Linux, with your data stored locally by default and optional cloud sync.
 
-- **[Launch BTC Web](https://btc.qgis.ge)** — სრული აპლიკაცია ბრაუზერში, ინსტალაცია არ სჭირდება
+- **[Launch NTC Web](https://btc.qgis.ge)** — სრული აპლიკაცია ბრაუზერში, ინსტალაცია არ სჭირდება
 - **[Google Play](https://play.google.com/store/apps/details?id=ge.btc.field_app)** — Android-ის ვერსია, ავტომატური განახლებებით
 - **[Download the app](https://github.com/Georgian-Cartographers-Association/GCA-btc-field-app/releases/latest)** — Android APK, Windows Setup/Portable, Linux AppImage/.deb/.rpm
 - **[ბტკ ბლანკი](https://github.com/Georgian-Cartographers-Association/GCA-btc-field-app/releases/latest)** — 6-სექციანი ფიზიკურ-გეოგრაფიული ბლანკი GPS-ით, კოორდინატების კონვერტერით, ფოტოებით
-- **[Import / Export](https://github.com/Georgian-Cartographers-Association/GCA-btc-field-app/releases/latest)** — .btk, .btkz (ფოტო+GPS), PDF, Excel, KML, GeoJSON, CSV, GPX
+- **[Import / Export](https://github.com/Georgian-Cartographers-Association/GCA-btc-field-app/releases/latest)** — .ntc, .ntcz (ფოტო+GPS; ძველი .btk, .btkz-იც), PDF, Excel, KML, GeoJSON, CSV, GPX
 - **[სტატისტიკა და ანალიზი](https://btc.qgis.ge)** — ბტკ-ების შედარება, მცენარეულობა, ნიადაგი, გეომასები, სიმაღლის ზოლები, შედეგების PDF
 - **ორენოვანი ჩანაწერი** — ბლანკის შევსება ქართულად, ინგლისურად ან ორივე ენაზე
-- **[GPS ტრეკი](https://btc.qgis.ge)** — ჩაწერა → GPX ექსპორტი → .btkz-ში ავტოჩართვა
+- **[GPS ტრეკი](https://btc.qgis.ge)** — ჩაწერა → GPX ექსპორტი → .ntcz-ში ავტოჩართვა
 - **[რუქის ინსტრუმენტები](https://btc.qgis.ge)** — მანძილისა და ფართობის გაზომვა, ძიება, ამინდი, საკუთარი WMS/XYZ სერვისები
 
 ## Screenshots
@@ -57,8 +57,10 @@ A joint project of Tbilisi State University and the **Georgian Cartographers Ass
 
 ## რა არის ბტკ?
 
-> **ბტკ = ბუნებრივ-ტერიტორიული კომპლექსი**
+> **ბტკ = ბუნებრივ-ტერიტორიული კომპლექსი** · English: **NTC = natural-territorial complex**
 > ლანდშაფტური გეოგრაფიის ფუნდამენტური სტრუქტურული ერთეული — ტერიტორიის ის ნაწილი, სადაც **რელიეფი, ნიადაგი, მცენარეულობა, ჰიდროლოგია და მიკროკლიმატი** ერთიან, ურთიერთდაკავშირებულ სისტემას ქმნიან.
+
+**სახელი:** ქართულად — *ბუნებრივ-ტერიტორიული კომპლექსების საველე აპლიკაცია*, ინგლისურად — *natural-territorial complex field app*, მოკლედ **NTC Field App**. 1.22-მდე აპს ინგლისურად BTC Field App ერქვა (ბტკ-ს ლათინური ჩანაწერი); პაკეტის სახელი `ge.btc.field_app` და ვებ-მისამართი btc.qgis.ge უცვლელია.
 
 ეს აპლიკაცია გამიზნულია **პირდაპირ ველში** ბტკ-ების კომპონენტების აღწერისა და გაზომვებისთვის, ნ. ბერუჩაშვილის **ლანდშაფტურ-გეოფიზიკური კვლევის** მეთოდიკის მიხედვით.
 
@@ -81,7 +83,7 @@ A joint project of Tbilisi State University and the **Georgian Cartographers Ass
 
 SHA256 checksums: `checksums-android.txt` · `checksums-windows.txt` · `checksums-linux.txt`
 
-**Google Play:** [BTC Field App](https://play.google.com/store/apps/details?id=ge.btc.field_app) (`ge.btc.field_app`) საჯაროდ ხელმისაწვდომია. Android-ზე რეკომენდებულია Play-დან დაყენება: განახლებები ავტომატურად მოდის.
+**Google Play:** [NTC Field App](https://play.google.com/store/apps/details?id=ge.btc.field_app) (`ge.btc.field_app`) საჯაროდ ხელმისაწვდომია. Android-ზე რეკომენდებულია Play-დან დაყენება: განახლებები ავტომატურად მოდის.
 
 > [!NOTE]
 > ახალი ფუნქციები (სტატისტიკა და ანალიზი, Excel, რუკა PDF-ში, სინქრონიზაციის სტატუსი, ორენოვანი ჩანაწერი, ინგლისური გზამკვლევი) ჯერ ვებ-ვერსიაშია ([btc.qgis.ge](https://btc.qgis.ge)). Google Play-ზე და GitHub Releases-ზე ისინი 1.22 ვერსიით გამოჩნდება.
@@ -124,8 +126,8 @@ sudo dpkg -i btk-linux-*.deb && sudo apt-get install -f
 
 | ფორმატი | შიგთავსი | |
 |---|---|---|
-| **.btk** | JSON — ჩანაწერების სრული მონაცემები | import ✓ · export ✓ |
-| **.btkz** | ZIP — ჩანაწერები + ფოტოები + GPS ტრეკები | import ✓ · export ✓ |
+| **.ntc** | JSON — ჩანაწერების სრული მონაცემები (ძველი **.btk** ფაილებიც იხსნება) | import ✓ · export ✓ |
+| **.ntcz** | ZIP — ჩანაწერები + ფოტოები + GPS ტრეკები (ძველი **.btkz** ფაილებიც იხსნება) | import ✓ · export ✓ |
 | **PDF** | A4, ქართული ფონტი (Noto Sans Georgian), ფოტოები, ყველა ცხრილი, ადგილმდებარეობის რუკა (ინტერნეტით); ქართულად, ინგლისურად ან ორივეზე | export · share |
 | **Excel** | .xlsx — ჩანაწერები და ყველა ცხრილი ცალკე ფურცლებზე | export · share |
 | **KML** | Google Earth / QGIS / ArcGIS | export · share |
@@ -156,7 +158,7 @@ sudo dpkg -i btk-linux-*.deb && sudo apt-get install -f
 - საქართველოს ადმინ. საზღვრები (GeoJSON) — რეგიონები, მუნიციპალიტეტები
 - **GPS ტრეკის ჩაწერა** — ტრეკის ისტორია, GPX ექსპორტი, სიზუსტის მაჩვენებელი, ჩანაწერის ტრეკთან დაკავშირება. 1.22-დან Android-ზე ჩაწერა ეკრანის ჩაქრობისასაც გრძელდება (შეტყობინებით)
 - **ჩანაწერები რუქაზე** — ჯგუფების ფერებით, ფილტრით, ხილულ არეში მყოფი ჩანაწერებით
-- ტრეკი **ავტომატურად .btkz-ში** — ჩანაწერების მიმდებარე დღის ტრეკები
+- ტრეკი **ავტომატურად .ntcz-ში** — ჩანაწერების მიმდებარე დღის ტრეკები
 
 ### UX
 
@@ -253,7 +255,7 @@ lib/
 │   ├── repositories/                # Local / Cloud / Expedition / User
 │   ├── sync/                        # Version vectors, conflict guard, kept versions, sync status
 │   └── services/
-│       ├── export_service.dart      # .btk .btkz PDF KML GeoJSON CSV GPX
+│       ├── export_service.dart      # .ntc .ntcz (.btk .btkz) PDF KML GeoJSON CSV GPX
 │       ├── records_workbook.dart    # Excel (.xlsx) export
 │       ├── statistics_pdf.dart      # Statistics results PDF with charts
 │       ├── pdf_map.dart             # Location map image for the PDF
@@ -266,7 +268,7 @@ lib/
 ├── utils/                           # Coordinate conversion, UTM, measurement
 └── features/
     ├── map/                         # FlutterMap, tile layers, measurement, search, weather
-    ├── form/                        # 6-section BTC form + photo panels
+    ├── form/                        # 6-section NTC form + photo panels
     ├── records/                     # List, search, batch ops, import/export
     ├── stats/                       # Statistics, comparison, analysis, results export
     ├── sync/                        # Sync status, kept versions review
@@ -293,7 +295,7 @@ lib/
 | `wakelock_plus` | Keep screen on |
 | `file_picker` | File import / Save As dialog |
 | `pdf` + `printing` | PDF export (Noto Sans Georgian) |
-| `archive` | .btkz ZIP encoding/decoding |
+| `archive` | .ntcz ZIP encoding/decoding |
 | `share_plus` | Share files (mobile, desktop, web) |
 | `http` | GitHub Releases API + weather |
 | `package_info_plus` | Version for update check |

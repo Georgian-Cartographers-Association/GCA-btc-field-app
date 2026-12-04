@@ -1271,25 +1271,25 @@ abstract class AppLocalizations {
   /// No description provided for @btkFileTitle.
   ///
   /// In ka, this message translates to:
-  /// **'ბტკ ჩანაწერი (.btk)'**
+  /// **'ბტკ ჩანაწერი (.ntc)'**
   String get btkFileTitle;
 
   /// No description provided for @btkFileSub.
   ///
   /// In ka, this message translates to:
-  /// **'ტექსტური მონაცემები'**
+  /// **'ტექსტური მონაცემები; ძველი .btk ფაილებიც იხსნება'**
   String get btkFileSub;
 
   /// No description provided for @btkzFileTitle.
   ///
   /// In ka, this message translates to:
-  /// **'ბტკ ფოტოებით (.btkz)'**
+  /// **'ბტკ ფოტოებით (.ntcz)'**
   String get btkzFileTitle;
 
   /// No description provided for @btkzFileSub.
   ///
   /// In ka, this message translates to:
-  /// **'ჩანაწერები + ფოტოები'**
+  /// **'ჩანაწერები + ფოტოები; ძველი .btkz ფაილებიც იხსნება'**
   String get btkzFileSub;
 
   /// No description provided for @deleteRecordConfirm.
@@ -2549,13 +2549,13 @@ abstract class AppLocalizations {
   /// No description provided for @invalidBtkFile.
   ///
   /// In ka, this message translates to:
-  /// **'არასწორი .btk ფაილის ფორმატი'**
+  /// **'არასწორი .ntc ფაილის ფორმატი'**
   String get invalidBtkFile;
 
   /// No description provided for @invalidBtkzFile.
   ///
   /// In ka, this message translates to:
-  /// **'არასწორი .btkz ფორმატი'**
+  /// **'არასწორი .ntcz ფორმატი'**
   String get invalidBtkzFile;
 
   /// No description provided for @shareRecordsGeoJson.
@@ -3521,7 +3521,7 @@ abstract class AppLocalizations {
   /// No description provided for @trackNotificationTitle.
   ///
   /// In ka, this message translates to:
-  /// **'BTC Field App'**
+  /// **'ბტკ საველე აპლიკაცია'**
   String get trackNotificationTitle;
 
   /// No description provided for @trackNotificationText.
