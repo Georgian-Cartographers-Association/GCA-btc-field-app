@@ -273,6 +273,14 @@ String _pdfText(BtkRecord r, String georgian, Map<String, String> english, Strin
 
 
 class ExportService {
+  /// Records without photos. Files saved before 1.22 end in .btk and still
+  /// open, as do plain .json files.
+  static const recordsExtension = 'ntc';
+  static const recordsImportExtensions = ['ntc', 'btk', 'json'];
+
+  /// Records with photos and tracks (a ZIP). Before 1.22 these ended in .btkz.
+  static const bundleExtension = 'ntcz';
+  static const bundleImportExtensions = ['ntcz', 'btkz'];
 
   /// iPads show the share sheet as a popover, and refuse to open it with no
   /// position to attach to.
@@ -443,7 +451,7 @@ class ExportService {
     final json = buildGeoJson(records);
     final bytes = Uint8List.fromList(utf8.encode(json));
     final file = XFile.fromData(bytes,
-        name: 'btk_records.geojson',
+        name: 'ntc_records.geojson',
         mimeType: 'application/geo+json');
     await _shareFiles([file], subject: l10n.shareRecordsGeoJson);
   }
@@ -452,14 +460,14 @@ class ExportService {
       {ExportCoordFormat coordFormat = ExportCoordFormat.dd}) async {
     final csv = buildCsv(records, coordFormat: coordFormat);
     final bytes = Uint8List.fromList(utf8.encode('\uFEFF$csv'));
-    final file = XFile.fromData(bytes, name: 'btk_records.csv', mimeType: 'text/csv');
+    final file = XFile.fromData(bytes, name: 'ntc_records.csv', mimeType: 'text/csv');
     await _shareFiles([file], subject: l10n.shareRecordsCsv);
   }
 
   static Future<void> shareXlsx(List<BtkRecord> records, AppLocalizations l10n) async {
     final file = XFile.fromData(
       buildRecordsWorkbook(records, l10n),
-      name: 'btc_records.xlsx',
+      name: 'ntc_records.xlsx',
       mimeType: 'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet',
     );
     await _shareFiles([file], subject: l10n.shareRecordsXlsx);
@@ -829,7 +837,7 @@ class ExportService {
     final buf = StringBuffer();
     buf.writeln('<?xml version="1.0" encoding="UTF-8"?>');
     buf.writeln(
-        '<gpx version="1.1" creator="BTC Field App" '
+        '<gpx version="1.1" creator="NTC Field App" '
         'xmlns="http://www.topografix.com/GPX/1/1">');
     buf.writeln('  <trk>');
     buf.writeln('    <name>GPS Track $dateStr</name>');
@@ -934,20 +942,20 @@ class ExportService {
   static String pdfFilename(List<BtkRecord> records) {
     if (records.length == 1) {
       final r = records.first;
-      return 'btk_${_label(r)}_${_fmtDate(r.date)}.pdf';
+      return 'ntc_${_label(r)}_${_fmtDate(r.date)}.pdf';
     }
-    return 'btk_${records.length}_records_${_fmtDate(DateTime.now())}.pdf';
+    return 'ntc_${records.length}_records_${_fmtDate(DateTime.now())}.pdf';
   }
 
   static String _btkFilename(List<BtkRecord> records) {
     if (records.length == 1) {
       final r = records.first;
-      return 'btk_${_label(r)}_${_fmtDate(r.date)}.btk';
+      return 'ntc_${_label(r)}_${_fmtDate(r.date)}.$recordsExtension';
     }
-    return 'btk_export_${_fmtDate(DateTime.now())}.btk';
+    return 'ntc_export_${_fmtDate(DateTime.now())}.$recordsExtension';
   }
 
-  // ── BTK import/export ────────────────────────────────────────────────────────
+  // ── .ntc import/export (named .btk before 1.22) ──────────────────────
 
   static Future<void> exportBtk(
       List<BtkRecord> records, BuildContext context) async {
@@ -977,7 +985,7 @@ class ExportService {
         dialogTitle: l10n.exportBtkTitle,
         fileName: filename,
         type: isDesktop ? FileType.custom : FileType.any,
-        allowedExtensions: isDesktop ? ['btk'] : null,
+        allowedExtensions: isDesktop ? [recordsExtension] : null,
         bytes: isDesktop ? null : Uint8List.fromList(bytes),
       );
       if (path == null) return;
@@ -996,14 +1004,14 @@ class ExportService {
     }
   }
 
-  /// Picks a .btk file and parses it. Returns null if user cancels.
+  /// Picks a .ntc (or older .btk) file and parses it. Returns null if user cancels.
   static Future<List<BtkRecord>?> parseBtkFile(AppLocalizations l10n) async {
     // Android doesn't support custom MIME-less extensions via FileType.custom
     final isDesktop = !kIsWeb &&
         (Platform.isWindows || Platform.isLinux || Platform.isMacOS);
     final result = await FilePicker.platform.pickFiles(
       type: isDesktop ? FileType.custom : FileType.any,
-      allowedExtensions: isDesktop ? ['btk', 'json'] : null,
+      allowedExtensions: isDesktop ? recordsImportExtensions : null,
       withData: true,
     );
     if (result == null || result.files.isEmpty) return null;
@@ -1021,7 +1029,7 @@ class ExportService {
     return decodeBtk(content, l10n);
   }
 
-  /// Reads the text of a .btk file. Files from every app version must load.
+  /// Reads the text of a .ntc or .btk file. Files from every app version must load.
   static List<BtkRecord> decodeBtk(String content, AppLocalizations l10n) {
     final map = jsonDecode(content) as Map<String, dynamic>;
     if (map['btk_export_version'] == null || map['records'] == null) {
@@ -1108,7 +1116,7 @@ class ExportService {
       List<BtkRecord> records, AppLocalizations l10n) async {
     final content = buildKml(records);
     final bytes = utf8.encode(content);
-    final filename = 'btk_${_fmtDate(DateTime.now())}.kml';
+    final filename = 'ntc_${_fmtDate(DateTime.now())}.kml';
 
     if (kIsWeb) {
       final file = XFile.fromData(bytes, name: filename,
@@ -1122,7 +1130,7 @@ class ExportService {
     await _shareFiles([XFile(file.path)], subject: l10n.shareRecordsKml);
   }
 
-  // ── .btkz (ZIP with photos) ──────────────────────────────────────────────────
+  // ── .ntcz (ZIP with photos; named .btkz before 1.22) ─────────────────
 
   static Future<void> exportBtkz(
       List<BtkRecord> records, BuildContext context) async {
@@ -1132,8 +1140,8 @@ class ExportService {
     final photoCount = built.photoCount;
     final trackCount = built.trackCount;
     final filename = records.length == 1
-        ? 'btk_${_label(records.first)}_${_fmtDate(records.first.date)}.btkz'
-        : 'btk_export_${_fmtDate(DateTime.now())}.btkz';
+        ? 'ntc_${_label(records.first)}_${_fmtDate(records.first.date)}.$bundleExtension'
+        : 'ntc_export_${_fmtDate(DateTime.now())}.$bundleExtension';
 
     if (kIsWeb) {
       await _shareFiles(
@@ -1149,7 +1157,7 @@ class ExportService {
         dialogTitle: l10n.exportBtkzTitle,
         fileName: filename,
         type: isDesktop ? FileType.custom : FileType.any,
-        allowedExtensions: isDesktop ? ['btkz'] : null,
+        allowedExtensions: isDesktop ? [bundleExtension] : null,
         bytes: isDesktop ? null : zipBytes,
       );
       if (path == null) return;
@@ -1243,7 +1251,7 @@ class ExportService {
         (Platform.isWindows || Platform.isLinux || Platform.isMacOS);
     final result = await FilePicker.platform.pickFiles(
       type: isDesktop ? FileType.custom : FileType.any,
-      allowedExtensions: isDesktop ? ['btkz'] : null,
+      allowedExtensions: isDesktop ? bundleImportExtensions : null,
       withData: true,
     );
     if (result == null || result.files.isEmpty) return null;

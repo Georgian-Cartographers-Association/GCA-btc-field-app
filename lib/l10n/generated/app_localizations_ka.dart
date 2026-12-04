@@ -612,16 +612,17 @@ class AppLocalizationsKa extends AppLocalizations {
   String get fileType => 'ფაილის ტიპი';
 
   @override
-  String get btkFileTitle => 'ბტკ ჩანაწერი (.btk)';
+  String get btkFileTitle => 'ბტკ ჩანაწერი (.ntc)';
 
   @override
-  String get btkFileSub => 'ტექსტური მონაცემები';
+  String get btkFileSub => 'ტექსტური მონაცემები; ძველი .btk ფაილებიც იხსნება';
 
   @override
-  String get btkzFileTitle => 'ბტკ ფოტოებით (.btkz)';
+  String get btkzFileTitle => 'ბტკ ფოტოებით (.ntcz)';
 
   @override
-  String get btkzFileSub => 'ჩანაწერები + ფოტოები';
+  String get btkzFileSub =>
+      'ჩანაწერები + ფოტოები; ძველი .btkz ფაილებიც იხსნება';
 
   @override
   String get deleteRecordConfirm => 'დარწმუნებული ხართ ამ ჩანაწერის წაშლაში?';
@@ -1264,10 +1265,10 @@ class AppLocalizationsKa extends AppLocalizations {
   String get fileReadFailed => 'ფაილი ვერ წაიკითხა';
 
   @override
-  String get invalidBtkFile => 'არასწორი .btk ფაილის ფორმატი';
+  String get invalidBtkFile => 'არასწორი .ntc ფაილის ფორმატი';
 
   @override
-  String get invalidBtkzFile => 'არასწორი .btkz ფორმატი';
+  String get invalidBtkzFile => 'არასწორი .ntcz ფორმატი';
 
   @override
   String get shareRecordsGeoJson => 'ბტკ ჩანაწერები — GeoJSON';
@@ -1827,7 +1828,7 @@ class AppLocalizationsKa extends AppLocalizations {
       'GPS სიგნალი დაიკარგა. ჩაწერილი წერტილები შენახულია.';
 
   @override
-  String get trackNotificationTitle => 'BTC Field App';
+  String get trackNotificationTitle => 'ბტკ საველე აპლიკაცია';
 
   @override
   String get trackNotificationText => 'GPS ტრეკი იწერება';

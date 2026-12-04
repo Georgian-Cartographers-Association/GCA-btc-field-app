@@ -1,6 +1,6 @@
 {
-    "name": "btk_field_app",
-    "short_name": "btk_field_app",
+    "name": "NTC Field App",
+    "short_name": "NTC Field App",
     "start_url": ".",
     "display": "standalone",
     "background_color": "#0175C2",

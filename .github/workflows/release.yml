@@ -67,7 +67,7 @@ jobs:
       - name: Upload APKs to Release
         uses: softprops/action-gh-release@v2
         with:
-          name: "BTC Field App ${{ github.ref_name }}"
+          name: "NTC Field App ${{ github.ref_name }}"
           files: |
             build/app/outputs/flutter-apk/btk-android-arm64.apk
             build/app/outputs/flutter-apk/btk-android-arm32.apk

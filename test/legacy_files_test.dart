@@ -71,6 +71,13 @@ void main() {
     expect(ascii.decode(pdf.sublist(0, 5)), '%PDF-');
   });
 
+  test('new exports are .ntc/.ntcz, and the old .btk/.btkz still open', () {
+    expect(ExportService.recordsExtension, 'ntc');
+    expect(ExportService.bundleExtension, 'ntcz');
+    expect(ExportService.recordsImportExtensions, containsAll(['ntc', 'btk']));
+    expect(ExportService.bundleImportExtensions, containsAll(['ntcz', 'btkz']));
+  });
+
   test('a file that is not a .btk export is refused', () {
     expect(() => ExportService.decodeBtk('{"records": []}', l10n),
         throwsException);

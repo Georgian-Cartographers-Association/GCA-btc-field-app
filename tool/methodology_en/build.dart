@@ -148,7 +148,7 @@ pw.Widget _cover() => pw.Column(
       style: pw.TextStyle(fontSize: 9, fontWeight: pw.FontWeight.bold),
     ),
     pw.Text(
-      'BTC Field App  ·  $guideEdition',
+      'NTC Field App  ·  $guideEdition',
       style: pw.TextStyle(fontSize: 8.5, color: _muted),
     ),
   ],

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- The name under the launcher icon. Phones set to Georgian show the
+         name in values-ka/strings.xml. -->
+    <string name="app_name">NTC Field App</string>
+</resources>
